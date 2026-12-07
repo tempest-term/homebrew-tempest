@@ -1,6 +1,6 @@
 cask "tempest" do
-  version "3.18.2"
-  sha256 "6e35d749dabb2e7a105b3e5ff30a9c1ce6ae7b8351da35dcc925943df6a76efd"
+  version "3.18.3"
+  sha256 "26826a318f162c84f1a8cb56fa4f803071e7e52f588e5903dad5966c28b6ead5"
 
   url "https://download.gotempest.app/Tempest-#{version}-arm64-mac.zip"
   name "Tempest"
