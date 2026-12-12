@@ -1,13 +1,13 @@
 class TempestCli < Formula
   desc "All-platform terminal emulator CLI: SSH, Telnet, RCON, FS, MCP server"
   homepage "https://gotempest.app"
-  version "3.18.4"
+  version "3.18.5"
   license :cannot_represent
 
   on_macos do
     on_arm do
       url "https://download.gotempest.app/cli/tempest-#{version}-darwin-arm64.tar.gz"
-      sha256 "9b4e3e69bbce3f843a9460d15ebbea4766bd998ae9e20ceb31ce817847ae7704"
+      sha256 "aecc1de1f1637d2e74bea238d9492f36393b81b10e707675a2eae74816326cfe"
     end
   end
 
